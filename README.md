@@ -4,10 +4,10 @@
 
 <br />
 
-<a href="https://portfolio-leonardo-nadson.vercel.app/"><img src="https://img.shields.io/badge/Portfólio-bb9af7?style=for-the-badge&logo=vercel&logoColor=1a1b27" alt="Portfólio" /></a>
-<a href="https://www.linkedin.com/in/leonardonadson/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:leonardo.nom@outlook.com"><img src="https://img.shields.io/badge/E--mail-7aa2f7?style=for-the-badge&logo=maildotru&logoColor=1a1b27" alt="E-mail" /></a>
-<a href="https://drive.google.com/file/d/1rhbXiBcqoxKYf6kCWz4w3GhCto2qfMYX/view?usp=sharing"><img src="https://img.shields.io/badge/Currículo-9ece6a?style=for-the-badge&logo=googledrive&logoColor=1a1b27" alt="Currículo" /></a>
+<a href="https://portfolio-leonardo-nadson.vercel.app/"><img src="https://img.shields.io/badge/Portfólio-9261ff?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio" /></a>
+<a href="https://www.linkedin.com/in/leonardonadson/"><img src="https://img.shields.io/badge/LinkedIn-2b2342?style=for-the-badge&logo=linkedin&logoColor=c8b5ff" alt="LinkedIn" /></a>
+<a href="mailto:leonardo.nom@outlook.com"><img src="https://img.shields.io/badge/E--mail-2b2342?style=for-the-badge&logo=maildotru&logoColor=c8b5ff" alt="E-mail" /></a>
+<a href="https://drive.google.com/file/d/1rhbXiBcqoxKYf6kCWz4w3GhCto2qfMYX/view?usp=sharing"><img src="https://img.shields.io/badge/Currículo-2b2342?style=for-the-badge&logo=googledrive&logoColor=c8b5ff" alt="Currículo" /></a>
 
 </div>
 
@@ -17,26 +17,28 @@
 
 ```kotlin
 val leonardo = Dev(
-    agora     = "Desenvolvedor Mobile @ Agiltec Soluções em TI",
+    agora     = "Desenvolvedor Mobile @ Agiltec",
+    antes     = listOf("React Native @ Intellissis", "Líder técnico full-stack @ CSA/IFRN"),
     estudando = "Tecnologia da Informação — UFRN",
-    foco      = listOf("mobile", "web full-stack"),
+    foco      = listOf("Android nativo", "React Native", "web full-stack"),
 )
 ```
 
-Gosto de transformar ideias em interfaces funcionais e bem estruturadas, do back-end até a tela do celular. Projetos, trajetória e experiências completas estão no **[meu portfólio](https://portfolio-leonardo-nadson.vercel.app/)**.
+Construo aplicativos Android que continuam funcionando sem sinal e sistemas web de gestão, da interface à API. Gosto de pensar no que acontece depois de um toque na tela: se a conexão cair, o que fica salvo? Projetos, trajetória e experiências completas estão no **[meu portfólio](https://portfolio-leonardo-nadson.vercel.app/)**.
 
 ## 🛠️ Stack principal
 
 <div align="center">
 
-![Kotlin](https://img.shields.io/badge/Kotlin-1a1b27?style=for-the-badge&logo=kotlin&logoColor=7F52FF)
-![Flutter](https://img.shields.io/badge/Flutter-1a1b27?style=for-the-badge&logo=flutter&logoColor=02569B)
-![React](https://img.shields.io/badge/React-1a1b27?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-1a1b27?style=for-the-badge&logo=typescript&logoColor=3178C6)
-![Java](https://img.shields.io/badge/Java-1a1b27?style=for-the-badge&logo=openjdk&logoColor=F89820)
-![Spring](https://img.shields.io/badge/Spring-1a1b27?style=for-the-badge&logo=spring&logoColor=6DB33F)
-![Python](https://img.shields.io/badge/Python-1a1b27?style=for-the-badge&logo=python&logoColor=3776AB)
-![Django](https://img.shields.io/badge/Django-1a1b27?style=for-the-badge&logo=django&logoColor=44B78B)
+![Java](https://img.shields.io/badge/Java-13121e?style=for-the-badge&logo=openjdk&logoColor=F89820)
+![Kotlin](https://img.shields.io/badge/Kotlin-13121e?style=for-the-badge&logo=kotlin&logoColor=7F52FF)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-13121e?style=for-the-badge&logo=jetpackcompose&logoColor=4285F4)
+![React Native](https://img.shields.io/badge/React%20Native-13121e?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Flutter](https://img.shields.io/badge/Flutter-13121e?style=for-the-badge&logo=flutter&logoColor=02569B)
+![React](https://img.shields.io/badge/React-13121e?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-13121e?style=for-the-badge&logo=typescript&logoColor=3178C6)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-13121e?style=for-the-badge&logo=springboot&logoColor=6DB33F)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-13121e?style=for-the-badge&logo=postgresql&logoColor=4169E1)
 
 </div>
 

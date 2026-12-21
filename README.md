@@ -17,10 +17,10 @@
 
 ```kotlin
 val leonardo = Dev(
-    agora     = "Desenvolvedor Mobile @ Agiltec",
-    antes     = listOf("React Native @ Intellissis", "Líder técnico full-stack @ CSA/IFRN"),
+    papel     = "Desenvolvedor Full-Stack e Mobile",
     estudando = "Tecnologia da Informação — UFRN",
     foco      = listOf("Android nativo", "React Native", "web full-stack"),
+    offline   = true,
 )
 ```
 
@@ -45,8 +45,8 @@ Construo aplicativos Android que continuam funcionando sem sinal e sistemas web 
 ## 📊 GitHub em números
 
 <div align="center">
-  <img src="./profile-summary-card-output/tokyonight/3-stats.svg" width="49%" alt="Estatísticas do GitHub" />
-  <img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" width="49%" alt="Linguagens com mais commits" />
+  <img src="./profile-summary-card-output/midnight_purple/3-stats.svg" width="49%" alt="Estatísticas do GitHub" />
+  <img src="./profile-summary-card-output/midnight_purple/2-most-commit-language.svg" width="49%" alt="Linguagens com mais commits" />
   <br /><br />
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/leonardonadson/leonardonadson/output/github-snake-dark.svg" />

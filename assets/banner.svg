@@ -1,91 +1,129 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Leonardo Nadson — Desenvolvedor Full-Stack e Mobile">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#16161e"/>
-      <stop offset="1" stop-color="#211c36"/>
+    <radialGradient id="glow1" cx="0.74" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#4b2298" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#4b2298" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0" cy="1" r="0.6">
+      <stop offset="0" stop-color="#301659" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#301659" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="lines" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#8b4bff" stop-opacity=".3"/>
+      <stop offset=".32" stop-color="#7146ef" stop-opacity=".06"/>
+      <stop offset=".6" stop-color="#9361ff" stop-opacity=".68"/>
+      <stop offset=".83" stop-color="#ecbaff" stop-opacity=".75"/>
+      <stop offset="1" stop-color="#713bfa" stop-opacity=".45"/>
     </linearGradient>
-    <linearGradient id="grad" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#7aa2f7"/>
-      <stop offset="0.55" stop-color="#bb9af7"/>
-      <stop offset="1" stop-color="#7dcfff"/>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#9261ff"/>
+      <stop offset="1" stop-color="#ecbaff"/>
     </linearGradient>
-    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1.2" fill="#a9b1d6" opacity="0.10"/>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#30234b" stop-opacity="0.92"/>
+      <stop offset="1" stop-color="#100b1f" stop-opacity="0.92"/>
+    </linearGradient>
+    <pattern id="dots" width="133" height="149" patternUnits="userSpaceOnUse">
+      <circle cx="13" cy="3" r="1" fill="#eeeaff" opacity="0.55"/>
+      <circle cx="80" cy="90" r="0.8" fill="#ba89ff" opacity="0.5"/>
     </pattern>
-    <filter id="blur" x="-100%" y="-100%" width="300%" height="300%">
-      <feGaussianBlur stdDeviation="55"/>
-    </filter>
-    <clipPath id="card"><rect width="1200" height="320" rx="20"/></clipPath>
+    <linearGradient id="fadeDots" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0.3" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="0.65" stop-color="#fff" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0.7"/>
+    </linearGradient>
+    <mask id="dotsMask"><rect width="1200" height="320" fill="url(#fadeDots)"/></mask>
+    <clipPath id="frame"><rect width="1200" height="320" rx="20"/></clipPath>
 
     <!-- "digitação": cada frase é revelada por um retângulo que cresce e encolhe -->
-    <clipPath id="t0"><rect x="128" y="196" height="44" width="0">
+    <clipPath id="t0"><rect x="128" y="200" height="44" width="0">
       <animate attributeName="width" dur="12s" repeatCount="indefinite"
-        values="0;412;412;0;0" keyTimes="0;0.125;0.267;0.317;1"/></rect></clipPath>
-    <clipPath id="t1"><rect x="128" y="196" height="44" width="0">
+        values="0;415;415;0;0" keyTimes="0;0.125;0.267;0.317;1"/></rect></clipPath>
+    <clipPath id="t1"><rect x="128" y="200" height="44" width="0">
       <animate attributeName="width" dur="12s" repeatCount="indefinite"
-        values="0;0;344;344;0;0" keyTimes="0;0.333;0.458;0.6;0.65;1"/></rect></clipPath>
-    <clipPath id="t2"><rect x="128" y="196" height="44" width="0">
+        values="0;0;346;346;0;0" keyTimes="0;0.333;0.458;0.6;0.65;1"/></rect></clipPath>
+    <clipPath id="t2"><rect x="128" y="200" height="44" width="0">
       <animate attributeName="width" dur="12s" repeatCount="indefinite"
-        values="0;0;394;394;0;0" keyTimes="0;0.667;0.792;0.933;0.983;1"/></rect></clipPath>
+        values="0;0;536;536;0;0" keyTimes="0;0.667;0.792;0.933;0.983;1"/></rect></clipPath>
   </defs>
 
-  <g clip-path="url(#card)">
-    <rect width="1200" height="320" fill="url(#bg)"/>
-    <rect width="1200" height="320" fill="url(#dots)"/>
-
-    <!-- brilhos de fundo -->
-    <circle cx="1010" cy="40" r="150" fill="#bb9af7" opacity="0.32" filter="url(#blur)">
-      <animate attributeName="cy" dur="10s" repeatCount="indefinite" values="40;80;40"/>
-    </circle>
-    <circle cx="700" cy="330" r="130" fill="#7aa2f7" opacity="0.22" filter="url(#blur)">
-      <animate attributeName="cx" dur="14s" repeatCount="indefinite" values="700;780;700"/>
-    </circle>
-    <circle cx="60" cy="0" r="110" fill="#7dcfff" opacity="0.12" filter="url(#blur)"/>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="320" fill="#0a0911"/>
+    <rect width="1200" height="320" fill="url(#glow1)"/>
+    <rect width="1200" height="320" fill="url(#glow2)"/>
+    <rect width="1200" height="320" fill="url(#dots)" mask="url(#dotsMask)"/>
+    <g fill="none" stroke="url(#lines)" stroke-width="0.8" opacity="0.9">
+      <path d="M0.0 190.0 C 285.0 285.0 382.5 300.0 648.8 175.0 S 945.0 280.0 1200.0 16.0"/>
+      <path d="M0.0 193.0 C 285.0 282.8 382.5 302.2 648.8 177.2 S 945.0 283.0 1200.0 20.5"/>
+      <path d="M0.0 196.0 C 285.0 280.5 382.5 304.5 648.8 179.5 S 945.0 286.0 1200.0 25.0"/>
+      <path d="M0.0 199.0 C 285.0 278.2 382.5 306.8 648.8 181.8 S 945.0 289.0 1200.0 29.5"/>
+      <path d="M0.0 202.0 C 285.0 276.0 382.5 309.0 648.8 184.0 S 945.0 292.0 1200.0 34.0"/>
+      <path d="M0.0 205.0 C 285.0 273.8 382.5 311.2 648.8 186.2 S 945.0 295.0 1200.0 38.5"/>
+      <path d="M0.0 208.0 C 285.0 271.5 382.5 313.5 648.8 188.5 S 945.0 298.0 1200.0 43.0"/>
+      <path d="M0.0 211.0 C 285.0 269.2 382.5 315.8 648.8 190.8 S 945.0 301.0 1200.0 47.5"/>
+      <path d="M0.0 214.0 C 285.0 267.0 382.5 318.0 648.8 193.0 S 945.0 304.0 1200.0 52.0"/>
+      <path d="M0.0 217.0 C 285.0 264.8 382.5 320.2 648.8 195.2 S 945.0 307.0 1200.0 56.5"/>
+      <path d="M0.0 220.0 C 285.0 262.5 382.5 322.5 648.8 197.5 S 945.0 310.0 1200.0 61.0"/>
+      <path d="M0.0 223.0 C 285.0 260.2 382.5 324.8 648.8 199.8 S 945.0 313.0 1200.0 65.5"/>
+      <path d="M0.0 226.0 C 285.0 258.0 382.5 327.0 648.8 202.0 S 945.0 316.0 1200.0 70.0"/>
+      <path d="M0.0 229.0 C 285.0 255.8 382.5 329.2 648.8 204.2 S 945.0 319.0 1200.0 74.5"/>
+      <path d="M0.0 232.0 C 285.0 253.5 382.5 331.5 648.8 206.5 S 945.0 322.0 1200.0 79.0"/>
+      <path d="M0.0 235.0 C 285.0 251.2 382.5 333.8 648.8 208.8 S 945.0 325.0 1200.0 83.5"/>
+      <path d="M0.0 238.0 C 285.0 249.0 382.5 336.0 648.8 211.0 S 945.0 328.0 1200.0 88.0"/>
+      <path d="M0.0 241.0 C 285.0 246.8 382.5 338.2 648.8 213.2 S 945.0 331.0 1200.0 92.5"/>
+      <path d="M0.0 244.0 C 285.0 244.5 382.5 340.5 648.8 215.5 S 945.0 334.0 1200.0 97.0"/>
+      <path d="M0.0 247.0 C 285.0 242.2 382.5 342.8 648.8 217.8 S 945.0 337.0 1200.0 101.5"/>
+      <path d="M0.0 250.0 C 285.0 240.0 382.5 345.0 648.8 220.0 S 945.0 340.0 1200.0 106.0"/>
+      <path d="M0.0 253.0 C 285.0 237.8 382.5 347.2 648.8 222.2 S 945.0 343.0 1200.0 110.5"/>
+      <path d="M0.0 256.0 C 285.0 235.5 382.5 349.5 648.8 224.5 S 945.0 346.0 1200.0 115.0"/>
+      <path d="M0.0 259.0 C 285.0 233.2 382.5 351.8 648.8 226.8 S 945.0 349.0 1200.0 119.5"/>
+      <path d="M0.0 262.0 C 285.0 231.0 382.5 354.0 648.8 229.0 S 945.0 352.0 1200.0 124.0"/>
+      <path d="M0.0 265.0 C 285.0 228.8 382.5 356.2 648.8 231.2 S 945.0 355.0 1200.0 128.5"/>
+      <path d="M0.0 268.0 C 285.0 226.5 382.5 358.5 648.8 233.5 S 945.0 358.0 1200.0 133.0"/>
+      <path d="M0.0 271.0 C 285.0 224.2 382.5 360.8 648.8 235.8 S 945.0 361.0 1200.0 137.5"/>
+      <path d="M0.0 274.0 C 285.0 222.0 382.5 363.0 648.8 238.0 S 945.0 364.0 1200.0 142.0"/>
+      <path d="M0.0 277.0 C 285.0 219.8 382.5 365.2 648.8 240.2 S 945.0 367.0 1200.0 146.5"/>
+    </g>
   </g>
-
-  <!-- barra de terminal -->
-  <circle cx="44" cy="38" r="7" fill="#f7768e"/>
-  <circle cx="68" cy="38" r="7" fill="#e0af68"/>
-  <circle cx="92" cy="38" r="7" fill="#9ece6a"/>
-  <text x="116" y="43" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="14" fill="#565f89">leonardonadson@github:~</text>
+  <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="19.5" fill="none" stroke="#ffffff1c" stroke-width="1.5"/>
 
   <!-- saudação e nome -->
-  <text x="96" y="112" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="26" fill="#a9b1d6">Olá, eu sou 👋</text>
-  <text x="94" y="174" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="64" font-weight="800" fill="url(#grad)" letter-spacing="-1">Leonardo Nadson</text>
+  <text x="96" y="100" font-family="Manrope, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="3" fill="#c8b5ff">OLÁ, EU SOU</text>
+  <text x="93" y="168" font-family="Manrope, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="66" font-weight="800" letter-spacing="-3" fill="#faf9ff">Leonardo Nadson<tspan fill="#9c6aff">.</tspan></text>
 
   <!-- prompt + frases -->
   <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="28">
-    <text x="96" y="229" fill="#9ece6a">❯</text>
-    <text x="130" y="229" fill="#c0caf5" clip-path="url(#t0)">Desenvolvedor Full-Stack</text>
-    <text x="130" y="229" fill="#c0caf5" clip-path="url(#t1)">Desenvolvedor Mobile</text>
-    <text x="130" y="229" fill="#c0caf5" clip-path="url(#t2)">Kotlin · React · Spring</text>
+    <text x="96" y="232" fill="#9c6aff">❯</text>
+    <text x="130" y="232" fill="#ac8bff" clip-path="url(#t0)">Desenvolvedor Full-Stack</text>
+    <text x="130" y="232" fill="#ac8bff" clip-path="url(#t1)">Desenvolvedor Mobile</text>
+    <text x="130" y="232" fill="#ac8bff" clip-path="url(#t2)">Android · React Native · Spring</text>
   </g>
   <!-- cursor acompanha a digitação -->
-  <rect y="205" width="3" height="30" fill="#bb9af7">
+  <rect y="208" width="3" height="30" fill="#ecbaff">
     <animate attributeName="x" dur="12s" repeatCount="indefinite"
-      values="132;540;540;132;132;470;470;132;132;520;520;132;132"
+      values="132;545;545;132;132;478;478;132;132;668;668;132;132"
       keyTimes="0;0.125;0.267;0.317;0.333;0.458;0.6;0.65;0.667;0.792;0.933;0.983;1"/>
     <animate attributeName="opacity" dur="0.9s" repeatCount="indefinite" values="1;1;0;0" keyTimes="0;0.5;0.5;1"/>
   </rect>
 
-  <rect x="96" y="262" width="140" height="4" rx="2" fill="url(#grad)"/>
+  <rect x="96" y="266" width="140" height="4" rx="2" fill="url(#bar)"/>
 
   <!-- janelinha de código -->
   <g>
     <animateTransform attributeName="transform" type="translate" dur="6s" repeatCount="indefinite" values="0 0;0 -6;0 0"/>
-    <rect x="770" y="62" width="380" height="206" rx="14" fill="#1a1b26" stroke="#292e42" stroke-width="1.5" opacity="0.96"/>
-    <line x1="770" y1="96" x2="1150" y2="96" stroke="#292e42" stroke-width="1.5"/>
-    <circle cx="792" cy="79" r="5" fill="#f7768e"/>
-    <circle cx="810" cy="79" r="5" fill="#e0af68"/>
-    <circle cx="828" cy="79" r="5" fill="#9ece6a"/>
-    <text x="1130" y="84" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#565f89">Dev.kt</text>
-    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15" xml:space="preserve">
-      <text x="792" y="126"><tspan fill="#bb9af7">val</tspan><tspan fill="#c0caf5"> dev = </tspan><tspan fill="#7aa2f7">Dev</tspan><tspan fill="#c0caf5">(</tspan></text>
-      <text x="792" y="150"><tspan fill="#c0caf5">  nome  = </tspan><tspan fill="#9ece6a">"Leonardo"</tspan><tspan fill="#c0caf5">,</tspan></text>
-      <text x="792" y="174"><tspan fill="#c0caf5">  foco  = </tspan><tspan fill="#9ece6a">"mobile + web"</tspan><tspan fill="#c0caf5">,</tspan></text>
-      <text x="792" y="198"><tspan fill="#c0caf5">  stack = </tspan><tspan fill="#7aa2f7">listOf</tspan><tspan fill="#c0caf5">(</tspan><tspan fill="#9ece6a">"Kotlin"</tspan><tspan fill="#c0caf5">, </tspan><tspan fill="#9ece6a">"React"</tspan><tspan fill="#c0caf5">),</tspan></text>
-      <text x="792" y="222"><tspan fill="#c0caf5">  aprendendo = </tspan><tspan fill="#ff9e64">true</tspan></text>
-      <text x="792" y="246"><tspan fill="#c0caf5">)</tspan></text>
+    <rect x="764" y="62" width="404" height="206" rx="16" fill="url(#card)" stroke="#ffffff20" stroke-width="1.5"/>
+    <line x1="764" y1="96" x2="1168" y2="96" stroke="#ffffff1c" stroke-width="1.5"/>
+    <circle cx="786" cy="79" r="5" fill="#9261ff"/>
+    <circle cx="804" cy="79" r="5" fill="#c8b5ff"/>
+    <circle cx="822" cy="79" r="5" fill="#ecbaff"/>
+    <text x="1148" y="84" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#8a84a3">Dev.kt</text>
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15">
+      <text x="786" y="126"><tspan fill="#9c6aff">val</tspan><tspan fill="#eeecfa"> dev = </tspan><tspan fill="#c8b5ff">Dev</tspan><tspan fill="#eeecfa">(</tspan></text>
+      <text y="150"><tspan x="806" fill="#eeecfa">nome</tspan><tspan x="880" fill="#eeecfa">= </tspan><tspan fill="#ecbaff">"Leonardo"</tspan><tspan fill="#eeecfa">,</tspan></text>
+      <text y="174"><tspan x="806" fill="#eeecfa">foco</tspan><tspan x="880" fill="#eeecfa">= </tspan><tspan fill="#ecbaff">"mobile + web"</tspan><tspan fill="#eeecfa">,</tspan></text>
+      <text y="198"><tspan x="806" fill="#eeecfa">stack</tspan><tspan x="880" fill="#eeecfa">= </tspan><tspan fill="#c8b5ff">listOf</tspan><tspan fill="#eeecfa">(</tspan><tspan fill="#ecbaff">"Kotlin"</tspan><tspan fill="#eeecfa">, </tspan><tspan fill="#ecbaff">"React"</tspan><tspan fill="#eeecfa">),</tspan></text>
+      <text y="222"><tspan x="806" fill="#eeecfa">offline</tspan><tspan x="880" fill="#eeecfa">= </tspan><tspan fill="#ff9463">true</tspan></text>
+      <text x="786" y="246" fill="#eeecfa">)</text>
     </g>
   </g>
 </svg>
